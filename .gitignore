@@ -1,0 +1,10 @@
+.env
+chroma_db/
+query_log.jsonl
+generated_notes/
+users.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
